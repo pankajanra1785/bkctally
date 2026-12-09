@@ -1,0 +1,14 @@
+RewriteEngine On
+RewriteBase /
+ErrorDocument 404 /index.php
+
+RewriteRule ^index\.php$ - [L]
+RewriteRule ^login\.php$ - [L]
+RewriteRule ^setup\.php$ - [L]
+RewriteRule ^dashboard\.php$ - [L]
+RewriteRule ^route\.php$ - [L]
+RewriteRule ^enable-rewrite\.php$ - [L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [L,QSA]

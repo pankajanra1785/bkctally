@@ -1,0 +1,8 @@
+/* Match front-end reading width in block editor */
+.editor-styles-wrapper {
+	font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+	color: #1e293b;
+	max-width: 48rem;
+	margin-left: auto;
+	margin-right: auto;
+}

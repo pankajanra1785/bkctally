@@ -1,0 +1,7 @@
+Options -Indexes
+RewriteEngine On
+
+# Pretty URLs optional — fall through to existing scripts
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^admin/(.*)$ admin/index.php?page=$1 [QSA,L]

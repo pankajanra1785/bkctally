@@ -1,0 +1,30 @@
+﻿GAADI EXPERTS — DOMAIN PAR INSTALL KAISE KAREIN
+================================================
+
+1. Is zip ko apne domain ke public_html folder mein extract karein
+   (ya subdomain folder, jaise: public_html/auction)
+
+2. File Manager / FTP se ye folders writable (755 ya 775) karein:
+   - config/
+   - storage/
+   - uploads/
+   - uploads/vehicles/
+   - uploads/docs/
+
+3. Browser mein kholein: https://aapka-domain.com/install.php
+   - MySQL database details bharein (hosting panel se)
+   - Admin email aur password set karein
+   - Install button dabayein
+
+4. Install ke baad:
+   - Admin login: https://aapka-domain.com/admin/login.php
+   - Buyer site: https://aapka-domain.com/
+   - install.php delete ya rename kar dein (security)
+
+5. Cron job (har 1 minute) — hosting panel se add karein:
+   php /full/path/to/cron.php
+
+6. Demo buyer (seed data):
+   Mobile: 9000000000 | Password: Demo@123
+
+Support: README.md mein full English guide hai.

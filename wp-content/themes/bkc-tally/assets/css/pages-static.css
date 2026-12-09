@@ -1,0 +1,198 @@
+/**
+ * Static templates: About Us + Contact Us.
+ */
+
+.bkc-static-page {
+	background: #fff;
+	color: var(--bkc-navy);
+}
+
+.bkc-static-hero {
+	background: linear-gradient(145deg, var(--bkc-navy) 0%, var(--bkc-navy-light) 70%, #0a1628 100%);
+	color: #fff;
+	padding: clamp(3rem, 7vw, 5.5rem) 0;
+}
+
+.bkc-static-hero__inner {
+	max-width: 900px;
+}
+
+.bkc-static-hero__kicker {
+	margin: 0 0 0.5rem;
+	font-size: 0.85rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--bkc-gold);
+	font-weight: 700;
+}
+
+.bkc-static-hero__title {
+	margin: 0;
+	font-size: clamp(2rem, 5vw, 3rem);
+	line-height: 1.15;
+	color: #fff;
+}
+
+.bkc-static-hero__lead {
+	margin: 1rem 0 0;
+	max-width: 60ch;
+	color: rgba(255, 255, 255, 0.9);
+}
+
+.bkc-static-section {
+	padding: clamp(2.5rem, 6vw, 4rem) 0;
+}
+
+.bkc-static-section--soft {
+	background: linear-gradient(180deg, #f7fafc 0%, #edf2f7 100%);
+}
+
+.bkc-static-grid {
+	display: grid;
+	gap: 1.25rem;
+}
+
+.bkc-static-grid--about-intro {
+	grid-template-columns: 1.35fr 0.9fr;
+}
+
+.bkc-static-grid--contact {
+	grid-template-columns: 1.05fr 1fr;
+}
+
+.bkc-static-card {
+	background: #fff;
+	border: 1px solid rgba(10, 22, 40, 0.08);
+	border-radius: 16px;
+	padding: clamp(1.25rem, 3vw, 2rem);
+	box-shadow: 0 14px 40px rgba(10, 22, 40, 0.06);
+}
+
+.bkc-static-card--accent {
+	background: linear-gradient(160deg, #0e223d 0%, #152f52 100%);
+	color: #fff;
+}
+
+.bkc-static-card--accent h2 {
+	color: #fff;
+}
+
+.bkc-static-card--accent .bkc-static-points li {
+	border-color: rgba(255, 255, 255, 0.2);
+}
+
+.bkc-static-card h2 {
+	margin-top: 0;
+	margin-bottom: 0.85rem;
+}
+
+.bkc-static-content p:first-child {
+	margin-top: 0;
+}
+
+.bkc-static-points {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: grid;
+	gap: 0.65rem;
+}
+
+.bkc-static-points li {
+	padding-bottom: 0.65rem;
+	border-bottom: 1px dashed rgba(10, 22, 40, 0.15);
+}
+
+.bkc-static-head {
+	margin-bottom: 1rem;
+}
+
+.bkc-static-head h2 {
+	margin: 0;
+}
+
+.bkc-static-features {
+	display: grid;
+	gap: 1rem;
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.bkc-static-feature {
+	background: #fff;
+	border: 1px solid rgba(10, 22, 40, 0.08);
+	border-radius: 14px;
+	padding: 1rem;
+}
+
+.bkc-static-feature h3 {
+	margin: 0 0 0.4rem;
+	font-size: 1.1rem;
+}
+
+.bkc-static-feature p {
+	margin: 0;
+	color: #334155;
+}
+
+.bkc-static-cta {
+	background: linear-gradient(160deg, var(--bkc-navy-light), var(--bkc-navy));
+	border-radius: 18px;
+	padding: clamp(1.25rem, 3vw, 2rem);
+	color: #fff;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 1rem;
+	flex-wrap: wrap;
+}
+
+.bkc-static-cta h2 {
+	margin: 0;
+	color: #fff;
+}
+
+.bkc-static-cta p {
+	margin: 0.45rem 0 0;
+	color: rgba(255, 255, 255, 0.92);
+}
+
+.bkc-static-contact-list {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 1rem;
+	display: grid;
+	gap: 0.75rem;
+}
+
+.bkc-static-contact-list li {
+	display: grid;
+	gap: 0.2rem;
+	padding-bottom: 0.6rem;
+	border-bottom: 1px dashed rgba(10, 22, 40, 0.2);
+}
+
+.bkc-static-contact-list strong {
+	color: var(--bkc-navy-light);
+}
+
+.bkc-static-contact-list a {
+	color: var(--bkc-navy);
+	text-decoration: none;
+}
+
+.bkc-static-contact-list a:hover {
+	text-decoration: underline;
+}
+
+.bkc-static-card--form .bkc-inquiry {
+	box-shadow: none;
+	border-color: rgba(10, 22, 40, 0.12);
+}
+
+@media (max-width: 960px) {
+	.bkc-static-grid--about-intro,
+	.bkc-static-grid--contact,
+	.bkc-static-features {
+		grid-template-columns: 1fr;
+	}
+}
